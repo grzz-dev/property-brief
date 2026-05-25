@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Property Brief — Property Intelligence for Media</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== PRESS BAR ===== -->
+  <div class="press-bar">For Press Use Only</div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="logo">
+          <span class="logo-eyebrow">THE</span>
+          <span class="logo-main">Property Brief</span>
+          <span class="logo-tagline">Property intelligence for media professionals by Wizel Property Group</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== FILTERS ===== -->
+  <div class="filters-bar">
+    <div class="container">
+      <div class="filters-inner">
+
+        <div class="filter-group">
+          <span class="filter-label">Category</span>
+          <div class="filter-pills">
+            <button class="filter-btn active" data-filter-type="category" data-filter="all">All</button>
+            <button class="filter-btn" data-filter-type="category" data-filter="transport">Transport</button>
+            <button class="filter-btn" data-filter-type="category" data-filter="healthcare">Healthcare</button>
+            <button class="filter-btn" data-filter-type="category" data-filter="leasing">Leasing</button>
+            <button class="filter-btn" data-filter-type="category" data-filter="foreign-capital">Foreign Capital</button>
+            <button class="filter-btn" data-filter-type="category" data-filter="development">Development</button>
+            <button class="filter-btn" data-filter-type="category" data-filter="housing">Housing</button>
+            <button class="filter-btn" data-filter-type="category" data-filter="interest-rates">Interest Rates</button>
+            <button class="filter-btn" data-filter-type="category" data-filter="planning">Planning</button>
+          </div>
+        </div>
+
+        <div class="filter-divider"></div>
+
+        <div class="filter-group">
+          <span class="filter-label">Brand</span>
+          <div class="brand-select-wrap">
+            <select id="brandSelect" class="brand-select">
+              <option value="all">All Brands</option>
+              <option value="at">Advise Transact</option>
+              <option value="ymp">Your Medical Property</option>
+              <option value="ctl">Commercial to Lease</option>
+              <option value="wpg">Wizel Property Group</option>
+            </select>
+            <svg class="select-arrow" width="11" height="11" viewBox="0 0 12 12" fill="none">
+              <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MAIN ===== -->
+  <main>
+    <div class="container">
+
+      <!-- Featured Article -->
+      <div class="featured-article" data-category="healthcare" data-brand="ymp">
+        <div class="featured-inner">
+          <div class="featured-image">
+            <img src="images/moorolbark-station-medical-centre.jpg" alt="Mooroolbark Station Medical Centre" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div class="featured-content">
+            <div class="article-meta">
+              <span class="category-tag healthcare">Healthcare</span>
+              <span class="brand-tag">Your Medical Property</span>
+              <span class="article-date">20 March 2026</span>
+            </div>
+            <h1 class="featured-headline">From Local Doctors to Local Hub: Mooroolbark's New Medical Home</h1>
+            <p class="featured-excerpt">A former Commonwealth Bank building in Mooroolbark has been transformed into a modern healthcare hub — the culmination of a decade of community care and a blueprint for how integrated medical facilities should be developed.</p>
+            <div class="featured-actions">
+              <a href="article-mooroolbark.html" class="btn-read">Read Full Brief</a>
+              <a href="#" class="btn-pdf" onclick="return false;">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 12h10M8 2v8m0 0L5.5 7.5M8 10l2.5-2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Download PDF
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid Section Header -->
+      <div class="section-header">
+        <h2>Latest Briefs</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- Article Cards (rendered by JS) -->
+      <div class="articles-grid" id="articlesGrid"></div>
+      <div class="no-results" id="noResults">No briefs found for this filter combination.</div>
+
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">The Property Brief</div>
+        <p class="footer-note">All content published on The Property Brief is available for citation and use in media coverage. Each brief includes direct quotes available on the record. For follow-up comment or further information, contact details are included within each brief.</p>
+        <p class="footer-legal">© 2026 The Property Brief &nbsp;·&nbsp; For media use only</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
